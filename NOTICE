@@ -1,0 +1,32 @@
+THIRD-PARTY SPECIFICATIONS AND TRADEMARK NOTICE
+=================================================
+
+1. Project License Scope (MIT)
+------------------------------
+The MIT License in the accompanying LICENSE file applies to the original source
+code, tests, example notebooks, developer scripts, and documentation authored
+for this project (`src/netskope_api/`, `tests/`, `examples/`, `scripts/`, and
+`docs/`, excluding third-party specifications listed below).
+
+2. Third-Party OpenAPI Specification
+------------------------------------
+The reference specification files in `docs/.netskope_api_docs/` (`netskope-openapi.json` and
+`table.csv`) are derived from Netskope REST API v2 Swagger/OpenAPI definitions
+and remain the proprietary intellectual property of Netskope, Inc.
+
+Those files are included strictly as local API references and code-generation
+inputs and are not covered by the project's MIT License. Redistributing or
+using Netskope documentation or API specifications outside your authorized
+terms remains subject to Netskope, Inc.'s terms of use.
+
+3. Proprietary Credentials & Environment Data
+---------------------------------------------
+Any local credential files or environment-specific tenant inventories (such as
+`.credentials/config.ini`) contain proprietary or sensitive operational data, are
+excluded from source distribution, and are not covered by the MIT License.
+
+4. Trademarks & Non-Affiliation
+-------------------------------
+This project (`netskope-api`) is an independent, unofficial client library and is
+not affiliated with, endorsed by, sponsored by, or supported by Netskope, Inc.
+"Netskope" is a trademark or registered trademark of Netskope, Inc.

@@ -1,0 +1,20 @@
+{
+  "api_version": "1.0.0",
+  "counts": {
+    "endpoint_classes": 52,
+    "get_operations": 679,
+    "pagination_specs": 130,
+    "paths": 993
+  },
+  "generated_files": {
+    "src/netskope_api/_pagination_specs.py": "d48fe7dc31f88e8f4704d8c2f7c3b5068602c8922a69a7dd0e4918df6db9c1d2",
+    "src/netskope_api/endpoints.py": "68b29c75245ec9bd70d55f156f5554fb672a8c784ee6bde2375820a92eec50cd"
+  },
+  "openapi": "3.0.1",
+  "retrieved_at": null,
+  "source": "Netskope vendor OpenAPI specification",
+  "source_note": "The OpenAPI version and source hash identify this snapshot; its original retrieval timestamp was not preserved.",
+  "source_revision": "1.0.0",
+  "source_sha256": "2277a99a83791489c928c5b5987f381f6459ae8766b96a90985a091948f1525e",
+  "source_url": null
+}

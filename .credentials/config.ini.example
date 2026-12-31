@@ -1,0 +1,8 @@
+[netskope]
+tenant = your_tenant_name
+token = your_api_token
+description = Primary Netskope tenant
+
+[netskope_sandbox]
+base_url = https://your-sandbox.goskope.com
+api_token = your_sandbox_api_token
